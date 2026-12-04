@@ -163,7 +163,7 @@
 
 <br/><br/>
 
-<img src="./assets/volleyball-animation.svg" width="700" />
+<img src="./assets/volleyball-animation.gif" width="720" alt="Animação: personagem neon executa um saque viagem no vôlei" />
 
 <br/>
 
