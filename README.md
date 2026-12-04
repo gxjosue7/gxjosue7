@@ -163,10 +163,6 @@
 
 <br/><br/>
 
-<img src="./assets/volleyball-animation.gif" width="720" alt="Animação: personagem neon executa um saque viagem no vôlei" />
-
-<br/>
-
 </div>
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:24243e,50:302b63,100:0f0c29&height=130&section=footer" />
